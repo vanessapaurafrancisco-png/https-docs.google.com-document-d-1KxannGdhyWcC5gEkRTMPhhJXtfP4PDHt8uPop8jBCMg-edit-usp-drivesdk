@@ -1,0 +1,79 @@
+git remote add origin https://github.com/vanessapaurafrancisco-png/https-docs.google.com-document-d-1KxannGdhyWcC5gEkRTMPhhJXtfP4PDHt8uPop8jBCMg-edit-usp-drivesdk.git
+ git branch -M main 
+git push -u origin main
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VPF Imóveis</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  border-bottom: 1px solid #333;
+}
+
+button {
+  background: gold;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.card {
+  background: #111;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>VPF IMÓVEIS</h2>
+  <a href="https://wa.me/5522992614903">
+    <button>WhatsApp</button>
+  </a>
+</header>
+
+<h1>Casas em Araruama</h1>
+
+<div class="card">
+  <h3>Casa Alto Padrão</h3>
+  <p>3 quartos • Piscina</p>
+  <p><b>R$ 850.000</b></p>
+</div>
+
+<div class="card">
+  <h3>Casa Moderna</h3>
+  <p>Design moderno</p>
+  <p><b>R$ 720.000</b></p>
+</div>
+
+<div class="card">
+  <h3>Casa com Hidro</h3>
+  <p>Área gourmet</p>
+  <p><b>R$ 900.000</b></p>
+</div>
+
+<h2>Quer vender seu imóvel?</h2>
+<a href="https://wa.me/5522992614903">
+  <button>Anunciar agora</button>
+</a>
+
+</body>
+</html>
